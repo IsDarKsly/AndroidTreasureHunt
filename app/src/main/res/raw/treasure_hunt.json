@@ -1,0 +1,37 @@
+[
+  {
+    "clue": "I hold the key to knowledge, but my shelves aren’t locked.",
+    "hint": "Students often study here at Oregon State University.",
+    "info": "The Valley Library — OSU’s main library, known for its extensive research collections.",
+    "latitude": 44.5652,
+    "longitude": -123.2761
+  },
+  {
+    "clue": "A river runs beside me, but my heart beats with commerce.",
+    "hint": "Historic street in Corvallis lined with shops and cafes.",
+    "info": "Downtown Corvallis — a hub for local businesses and community events.",
+    "latitude": 44.5646,
+    "longitude": -123.2620
+  },
+  {
+    "clue": "I’m green, peaceful, and my pathways twist through trees.",
+    "hint": "A popular park for picnics, frisbee, and summer concerts.",
+    "info": "Central Park — a community park in Corvallis that hosts the annual arts festival.",
+    "latitude": 44.564884,
+    "longitude": -123.266230
+  },
+  {
+    "clue": "I’m where you cheer, roar, and watch the Beavers battle.",
+    "hint": "OSU’s home for football games.",
+    "info": "Reser Stadium — the home field of the Oregon State Beavers football team.",
+    "latitude": 44.559542,
+    "longitude": -123.281397
+  },
+  {
+    "clue": "I’m home to critters from every corner of the Earth.",
+    "hint": "A place to learn about wildlife and conservation in Corvallis.",
+    "info": "Chintimini Wildlife Center — dedicated to rehabilitating injured wildlife and educating the public.",
+    "latitude": 44.6301,
+    "longitude": -123.2470
+  }
+]

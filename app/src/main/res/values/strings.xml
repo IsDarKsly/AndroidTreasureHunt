@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">TreasureHunt</string>
+    <string name="title_text">Treasure Hunt</string>
+    <string name="start_text">Start</string>
+    <string name="help_text">Help</string>
+    <string name="hint_text">Hint</string>
+    <string name="found_text">Found It!</string>
+    <string name="continue_text">Continue</string>
+    <string name="congrats_text">Congratulations!</string>
+    <string name="good_job_text">Good Job!</string>
+    <string name="quit_text">Quit</string>
+    <string name="failed_text">Not Quite!</string>
+    <string name="home_text">Home</string>
+    <string name="how_to_text">How To Play!</string>
+    <string name="help_info_text">After clicking the Play button, a timer will begin, and you will be given three different locations to find with their corresponding clues. If you believe that you have found the location of a clue, click Found It! on that clue. Try to get to each clue location as quickly as possible!</string>
+</resources>
